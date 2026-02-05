@@ -34,20 +34,6 @@ This change simplifies XML configurations, reduces duplication, and makes the ho
 
 See [#866](https://github.com/focus-shift/jollyday/issues/866)
 
-
-## Enhancements
-
-### Migrate from Jackson 2 to Jackson 3
-
-The `jollyday-jackson` module now uses Jackson 3 to take advantage of:
-
-- Improved performance and memory efficiency  
-- Compatibility with modern Java features  
-- Reduced technical debt and better future-proofing
-
-See [#863](https://github.com/focus-shift/jollyday/issues/863)
-
-
 ### Rename JapaneseHolidayManager to reflect the correct behaviour of bridging holidays
 
 Please adapt your own `jollyday.properties`, if you have one, and replace
@@ -99,5 +85,18 @@ parser.impl.de.focus_shift.jollyday.core.spi.FixedWeekdayRelativeToFixedHolidayC
 parser.impl.de.focus_shift.jollyday.core.spi.EthiopianOrthodoxHolidayConfiguration           = de.focus_shift.jollyday.core.parser.impl.EthiopianOrthodoxHolidayParser
 parser.impl.de.focus_shift.jollyday.core.spi.RelativeToEasterSundayHolidayConfiguration      = de.focus_shift.jollyday.core.parser.impl.RelativeToEasterSundayParser
 ```
+
+
+## Enhancements
+
+### Migrate from Jackson 2 to Jackson 3
+
+The `jollyday-jackson` module now uses Jackson 3 to take advantage of:
+
+- Improved performance and memory efficiency  
+- Compatibility with modern Java features  
+- Reduced technical debt and better future-proofing
+
+See [#863](https://github.com/focus-shift/jollyday/issues/863)
 
 
