@@ -86,6 +86,8 @@ parser.impl.de.focus_shift.jollyday.core.spi.EthiopianOrthodoxHolidayConfigurati
 parser.impl.de.focus_shift.jollyday.core.spi.RelativeToEasterSundayHolidayConfiguration      = de.focus_shift.jollyday.core.parser.impl.RelativeToEasterSundayParser
 ```
 
+See [#711](https://github.com/focus-shift/jollyday/issues/711)
+
 
 ## Enhancements
 
