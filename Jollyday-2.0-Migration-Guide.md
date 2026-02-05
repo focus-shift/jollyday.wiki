@@ -1,6 +1,6 @@
 # Before you start
 
-'Jollyday' needs ***Java 17 or later.***
+**Jollyday** needs ***Java 17 or later.***
 
 # 2.0 Migration
 
