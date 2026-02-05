@@ -1,14 +1,8 @@
-##### Table of contents  
-[2.0 M1 Migration](#2.0m1)  
-[2.0 M2 Migration](#2.0m2)  
-
 # Before you start
 
 'Jollyday' needs ***Java 17 or later.***
 
-<a name="2.0m1"/>
-
-# 2.0 M1 Migration
+# 2.0 Migration
 
 ## Breaking Changes
 
@@ -53,12 +47,6 @@ The `jollyday-jackson` module now uses Jackson 3 to take advantage of:
 
 See [#863](https://github.com/focus-shift/jollyday/issues/863)
 
-
-<a name="2.0m2"/>
-
-# 2.0 M2 Migration
-
-## Breaking Changes
 
 ### Rename JapaneseHolidayManager to reflect the correct behaviour of bridging holidays
 
